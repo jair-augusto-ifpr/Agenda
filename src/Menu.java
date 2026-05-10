@@ -9,8 +9,7 @@ public class Menu {
 		System.out.println("3ª Opção - Buscar Contato.");
 		System.out.println("4ª Opção - Remover Contato.");
 		System.out.println("Digite 0 - Para Finalizar.");
-		int escolha = t.nextInt();
-		return escolha;
+        return t.nextInt();
 
 	}
 }
